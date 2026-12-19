@@ -1,5 +1,5 @@
 # Lucas Werner Kuipers
 
-Software engineer specialized in iOS development with Swift, UIKit, and SwiftUI.
+Software engineer specialized in iOS development.
 
-Currently building Bump at amo. Previously at Goodnotes, Itaú Unibanco, Petlove, and BS2.
+Currently building Bump at amo. Previously Goodnotes, Itaú Unibanco, Petlove, and BS2.
