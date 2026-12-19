@@ -1,3 +1,3 @@
 Software engineer specialized in iOS development.
 
-Currently building Bump at amo. Previously Goodnotes, Itaú Unibanco, Petlove, and BS2.
+Currently building Bump (former Zenly). Previously Goodnotes, Itaú Unibanco, Petlove, and BS2.
